@@ -1,6 +1,5 @@
-*My API does not seem to be working when I try to deploy it on Heroku but it does work locally. I am still in the process of trying to figure this out but searching and listing details works as shown in the screenshots below.*
-
 # Prototype
+Deployed: https://comicstack.herokuapp.com/
 ## API
 The API that is being used is Comic Vine. The Comic Vine API holds more than 500,000 comic book issues that date back to the late 1930's. The API allows for multiple different ways to search the content whether it be by volume, issue or characters. Each individual issue holds a lot of information including characters, dates, issue number, volume, and a description.
 ## Search Criteria & Results
